@@ -1,2 +1,5 @@
-* Test
-* test
+* Dashboard
+* Personnes
+* Organisations
+* Paiements
+* Mails
